@@ -13,7 +13,7 @@
 ## LMS staging
 
 - [ ] Import succeeds as SCORM 1.2.
-- [ ] Orientation and all eleven labs launch.
+- [ ] Orientation and all thirteen labs launch.
 - [ ] Navigation and keyboard focus work.
 - [ ] Bookmarking and resume work after closing the player.
 - [ ] Score and lesson status are recorded correctly.
@@ -27,3 +27,11 @@
 - [ ] Known limitations and unresolved findings are documented.
 - [ ] Release notes name the commit used to build the ZIP.
 
+
+## v1.1 draft gates
+
+- [ ] Review reconstructed lab specifications and acceptance criteria against originals if recovered.
+- [ ] Verify all 14 SCOs, including orientation, and 13 mastery thresholds.
+- [ ] Verify cross-SCO navigation isolation, fresh learner isolation, and existing learner migration.
+- [ ] Upload replacement v1.1 PowerPoint and review it.
+- [ ] Run CI and package from this exact branch commit; do not merge until LMS staging succeeds.
