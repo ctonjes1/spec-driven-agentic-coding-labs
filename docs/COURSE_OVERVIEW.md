@@ -6,7 +6,7 @@ Specification-Driven Agentic Coding Labs develops disciplined collaboration with
 
 ## Format
 
-- Eleven independent labs
+- Thirteen independent labs
 - 45–60 minutes per lab
 - Rotating tracks: secure enterprise services and agents; Python automation and compliance tooling; .NET/Azure production systems
 - One frozen specification, one adversarial or failure-path test, and one evidence package per lab

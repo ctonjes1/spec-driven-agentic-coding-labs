@@ -4,13 +4,17 @@ A practical series of 45–60 minute labs for using Claude Code and Codex with p
 
 ## What is included
 
-- Eleven self-contained labs rotating across secure enterprise services and agents, Python automation and compliance tooling, and .NET/Azure production systems
+- Thirteen self-contained labs rotating across secure enterprise services and agents, Python automation and compliance tooling, and .NET/Azure production systems
 - A SCORM 1.2 course with an orientation SCO and one SCO per lab
 - Offline-capable HTML, CSS, and JavaScript source with no external runtime dependencies
 - Facilitator and LMS administrator guidance
-- A nine-slide editable PowerPoint overview
+- An editable PowerPoint overview (v1.0; v1.1 replacement pending binary upload)
 - Templates for specifications, traceability, and evidence collection
 - Automated source and package validation
+
+## Version 1.1 draft
+
+Adds Lab 12 (Privacy-Safe Request Telemetry Middleware) and Lab 13 (Persistent Autonomy Tripwire for an Agent). Both contain reconstructed instructional detail; see [provenance](docs/PROVENANCE.md). The existing eleven lab pages, templates and original license files are retained unchanged.
 
 ## Quick start
 

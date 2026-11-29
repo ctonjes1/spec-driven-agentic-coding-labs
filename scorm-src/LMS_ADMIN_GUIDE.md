@@ -2,7 +2,7 @@
 
 ## Package
 
-Specification Driven Agentic Coding Labs, SCORM 1.2, version 1.0. The package contains one orientation SCO and eleven lab SCOs.
+Specification Driven Agentic Coding Labs, SCORM 1.2, version 1.1 draft. The package contains one orientation SCO and thirteen lab SCOs.
 
 ## Import
 

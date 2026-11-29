@@ -6,3 +6,7 @@ The deck covers the verification problem, three-track course architecture, stand
 
 The presentation summarizes the course. The repository documentation and SCORM source remain the authoritative implementation materials.
 
+
+## v1.1 draft
+
+The current binary is the original v1.0 deck. The replacement should include all thirteen labs, 14 SCOs, privacy-safe telemetry and the persistent autonomy tripwire, with reconstruction and staging caveats. Upload the separately prepared v1.1 PowerPoint before merging.

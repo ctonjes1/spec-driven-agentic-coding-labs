@@ -2,7 +2,12 @@
 
 All notable changes will be documented here.
 
-## [Unreleased]
+## [Unreleased] — 1.1.0 draft
+
+- Add reconstructed Labs 12 and 13; expand orientation and manifest to 14 SCOs.
+- Preserve original eleven lab files and identifiers.
+- Harden SCORM navigation and standalone/LMS state isolation.
+- Expand validation and staging checklist.
 
 ## [1.0.0] - 2026-11-14
 
